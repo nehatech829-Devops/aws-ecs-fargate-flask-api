@@ -113,3 +113,19 @@ Aspiring DevOps Engineer
 
 Skills: Linux | AWS | Docker | Kubernetes | Terraform | Ansible | Git & GitHub
 
+---
+
+## 📸 Project Screenshots
+
+### Amazon ECR – Container Repository
+![ECR Repository](ecr.png)
+
+### ECS Fargate – Running Tasks
+![Running Tasks](task.png)
+
+### Target Group – Healthy Targets
+![Healthy Targets](health.png)
+
+### CloudWatch – Application Logs
+![CloudWatch Logs](logs.png)
+
